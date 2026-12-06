@@ -1,0 +1,14 @@
+{
+  "model": "google-bert/bert-base-uncased",
+  "max_length": 128,
+  "optimizer": "AdamW",
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "batch_size": 16,
+  "epochs": 2,
+  "scheduler": "linear, warmup 10%",
+  "train": 3000,
+  "val": 500,
+  "test": 1000,
+  "device": "cpu"
+}

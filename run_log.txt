@@ -1,0 +1,5 @@
+[NbConvertApp] Converting notebook NLP_lab11_12.ipynb to notebook
+C:\Users\User\AppData\Local\Programs\Python\Python313\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+2026-12-06 04:21:44.107388: E tensorflow/core/util/util.cc:131] oneDNN supports DT_BOOL only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+[NbConvertApp] Writing 239040 bytes to NLP_lab11_12.ipynb

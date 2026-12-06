@@ -1,0 +1,11 @@
+﻿English,Эталон,Seq2Seq,Seq2Seq + Attention
+we're not guilty .,мы не виноваты .,мы не <unk> .,мы не спали .
+he gets on my nerves .,он действует мне на нервы .,он <unk> <unk> .,он <unk> за себя в <unk> .
+have you talked to tom ?,ты поговорил с томом ?,ты можешь бы нибудь сказал ?,ты <unk> тому ?
+"did you hear that , mike ?","ты это слышал , майк ?",ты уже был сделал ?,ты это сделал это ?
+tom asked me to come here .,том попросил меня сюда прийти .,том сказал мне сегодня утром .,том попросил меня здесь .
+tom says it works .,"том говорит , что всё работает .","том говорит , что он прав .","том говорит , что он умер ."
+i asked them to describe it .,я попросил их описать его .,я хочу знать о <unk> .,я попросил их это <unk> .
+tom cautiously opened the envelope .,том осторожно открыл конверт .,том <unk> <unk> .,том <unk> <unk> <unk> .
+what are you driving at ?,что ты хочешь сказать ?,что ты <unk> ?,что вы <unk> ?
+i thought tom was innocent .,"я думал , том невиновен .","я думал , том был .","я думал , том невиновен ."

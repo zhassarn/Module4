@@ -1,0 +1,17 @@
+{
+  "d_model": 256,
+  "n_heads": 4,
+  "n_layers": 4,
+  "d_ff": 512,
+  "dropout": 0.1,
+  "pos": "sin/cos",
+  "pooling": "mean",
+  "tokenizer": "bert-base-uncased (WordPiece)",
+  "max_length": 128,
+  "lr": 0.0005,
+  "weight_decay": 0.01,
+  "batch_size": 32,
+  "epochs": 5,
+  "scheduler": "linear, warmup 10%",
+  "train": 10000
+}
